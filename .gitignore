@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Large model artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Optional Hugging Face / Transformers cache
+.cache/
+huggingface/
+hf_cache/
+
+# Optional training logs
+logs/
+wandb/
+
+# Optional environment files
+.env
+.env.local
+
+# Optional VS Code settings
+.vscode/
+
+# Optional temp files
+*.swp
+*.tmp

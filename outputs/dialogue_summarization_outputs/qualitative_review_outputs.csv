@@ -1,0 +1,613 @@
+dialogue,summary,bert_gpt_generated_summary,review_label
+"Jeff: Do you know guys anything about the agreement?
+Vladimir: the most important is that they decided it's neither a sea nor a lake
+Vladimir: so it will have a special legal status
+Tanya: and they will completely divide the seabed up
+Jeff: sure, it's rich in resources
+Donald: yeah, mostly gas and oil
+Vladimir: and ""between 80-90% of the world's caviar is sourced from the Caspian""!!!
+Jeff: hahaha, right!","In the agreement it was decided that it's neither a sea nor a lake and it will have a special legal status. They will also completely divide the seabed up. It's rich in resources, mostly gas and oil.","Julie is going to the gym.  Julie has a lot of work to do, but she's not going to do it alone.   There's a lot to do in the gym, so she's going to take care of herself and her hairline. She's not sure if she'll be able to get it done in time, but it's not as bad as it used to be, so it's a good idea to try.",Low lexical alignment
+"Erin: hey what's up. what you're doing today? Would you find some time to do the interview? :)
+Ashley: Hi! I’m free whenever
+Erin: Great, are you at the camp?
+Ashley: Yep, I’m here now.
+Erin: Ok I can come over there
+Ashley: Sounds good. Just shoot me a message and we can meet at the pool or restaurant
+Erin: Alright!
+Erin: Is the wifi good today?
+Ashley: Yeah pretty decent, but usually it's less spotty in the restaurant area
+Erin: Ok I see, so the restaurant it is
+Ashley: Alright
+Erin: I'm on my way!
+Ashley: I'm sitting in the back",Erin will meet Ashley in the restaurant for the interview. ,"Julie is going to the gym today.  Julie has a lot of work to do.    Kate will be there for a couple of hours. Julia will come back on Friday morning to take care of the kids, but she will be back on Saturday for a few more hours to do some homework and then go to the library to check on her computer. Julia is not sure if she will go to work on Saturday, so she will have to",Partial lexical alignment
+"Kane: have you heard the new 30 seconds to mars album?
+Shannon: no, is it good?
+Kane: you should so check it out
+Shannon: ok thanks for the recommendation
+Kane: no prob",Kane recommends the new 30 Seconds to Mars album to Shannon.,"Julie is going to the gym today.  Julie has a lot of work to do.    Kate will be there for a few minutes and then she will come back to her room to talk about it. 
+Julie will come in a couple of minutes to talk to Kate about it, but she will have to go to the bathroom to get her hair done and make sure she's not going to be late for the exam tomorrow.",Low lexical alignment
+"Joana: wana play some games?
+Sandy: what games?
+Joana: maybe dixit?
+Joana: or carcassonne?
+Sandy: why not?
+Joana: ok, I'll bring them 2 u
+Sandy: great :)",Joana will bring Sandy some games like dixit and carcassonne.,"Julie is going to the gym.  Julie has a lot of work to do, so she's going to take a break from work.   Kate will take care of her homework. Julia will come back in a few hours, so Julia will take a shower and then go to the bathroom. Julia has to go to her room to get some   ersatz  erythems and  a bottle of iced tea.",Partial lexical alignment
+"Thelma: i dont have anything to wear
+Louisa: your wardrobe is full of clothes
+Thelma: but i have to look wonderful
+Louisa: ok i can bring you my red velvet dress
+Thelma: really? :O
+Thelma: it would be great!
+Louisa: no problem ;)",Louisa will lend Thelma her red velvet dress.,"Julie is going to buy a new dress for her birthday.  Julie will buy it for her.    Marissa will buy her a dress for the party, but she will have to go to the mall and buy it herself  before the party. 
+Julie wants to wear it on her birthday, so she will go to a party with her friends. 't sure if she likes it, but it's not going to be",Low lexical alignment
+"Dan: <file_photo>
+Hulk: omg! Did it hurt?
+Dan: no. I got an injection with anaesthesis. But its not working any more and it hurts:(
+Pete: you're quite swollen
+Dan: Its nothing compared to yesterday!
+Hulk: you're kidding
+Hulk: were you even more swollen than this?
+Dan: Yes
+Pete: Jesus",Dan's had an injection with anaesthesis because he got swollen. He feels it's not working though and it still hurts him.,"Julie is going to go to the gym.  Julie has a lot of painkillers, so she's going to have to take some of them.   There's no way around it, but she's not going to be able to do it for a few days. Julie will try to get some of the painkillers she needs, but it's not good enough to keep her going for a week or two, so Julie will have to go.",Low lexical alignment
+"Dick: We're going to the apt now, wanna come and see it too?
+Frank: Yeah, plus I can talk you into buying it, so we could be neighbours :)
+Dick: You know which one it is right? It's 32/3
+Frank: Ok, thanks. I know all the apts in building 32 are for sale, but I didn't know which one you wanted to buy.
+Dick: It's the big on with the terrace, around 85 m
+Frank: Grrr.... I'm jealous cause mine's only 65.
+Dick: :)
+Frank: If you decide to buy it, I have a contractor that does everything, and he's dirt cheap too!
+Dick: Cool, I'll be putting most of my cash in as a down payment, so I won't have much left for renovations.
+Frank: How much do you have, 10% or 15%.
+Dick: We're putting down 10. We can get quite a good mortgage rate apparently.
+Frank: Alright, sounds good. How many apts have you seen already?
+Dick: This will be the first one in this neighbourhood.
+Frank: But in total?
+Dick: 5. We saw 2 last week and 3 last month, but nothing really appealing,
+Frank: You're gonna love my area. It's so peaceful and tranquil.
+Dick: I'm gonna have to liven up the place then :)
+Frank: Ok, whatever. Don't forget to bring a measure. Do you have one of those electronic ones?
+Dick: No
+Frank: I'll bring one then. They're super cool and easy to use. You can plan each room by knowing the dimensions.
+Dick: Ok, great. See you in 30 min.
+Frank: Ok",Dick is going to buy an apartment in Frank's neighbourhood. Dick and Frank are going to see the apartment in 30 minutes.,"Julie is going to the gym for a week.  Julie has a lot of work to do, so she's going to take care of herself.   Kate is going out on a date with a friend, but she doesn't want to go out with him because she's afraid of his attitude and he's not going to let her know if she wants to go. Julia will go to a gym with her friend, so they can't go out",Low lexical alignment
+"David: Hi victor how are you?
+Victor: i am fine thanks, what about you?
+David: very well thanks, i heard you have taken over Chris's company? is that true?
+Victor: Yes he was under huge debt, but he is still working as Director
+David: That is good, your running company at its old premises?
+Victor: No i sold off the office and accommodated them in my office, you know there is a lot of free space.
+David: yes i know. thats good to hear i was worried about Chris but really appreciate what you are doing.
+Victor: he was not willing to get help so i thought to do it this way.. and he can own it back anytime he wants
+David: God bless you
+Victor: Thanks, hows your business?
+David: its good but not too much work these days..
+Victor: yes market is very slow..
+David: yes expecting it to get better by the end of the year.
+Victor: really? we can hope for the best
+David: yes.","Victor took over Chris's company, which was under a huge debt. He sold the office and did some changes but Chris still works there as Director. David's business goes very slow but he expects it to get better by the end of the year.","Julie is going to go to the gym.  Julie has a lot of work to do, but she's not sure if she's going to do it well or not.   There are a few things she needs to do to prepare herself for the gym, but it's not as bad as it used to be. She's not going to be there for a few weeks. She will go to a gym with her parents. 
+Julie",Low lexical alignment
+"Chandler: Phoebe!! Do you have money?? 
+Phoebe: Yes I have .. But why do you need it..
+Chandler: Open your door.. And pay the delivery guy standing outside my door..
+Phoebe: Oh chandler !! you idiot... On my way..",Chandler asks Phoebe to open the door and pay the delivery guy standing outside his door.,Julie is going to go to the gym.  Julie will be there for a few minutes and will come back with a bottle of water.   Julie wants to take a shower and then go to her room. Julie will take her to the bathroom to get some iced tea. Julie has to take her iced  iced water and iced coffee   in case she needs to go back to the  ianro.,Low lexical alignment
+"Martha: how do you feel about minimalism?
+Jake: I used to think it's total bullshit
+Jake: like, it's still about spending
+Jake: but it's about shifting the paradigm from buying cheap to buying expensive stuff
+Martha: if expensive lives longer, ofc
+Jake: right
+Martha: I'm asking because I just saw this documentary about minimalism gurus
+Martha: and I felt mixed about it
+Jake: I think it's a good idea to buy things that will serve you longer
+Jake: but it's so difficult to be mindful about everything you buy
+Martha: I feel there are so many conflicting priorities when it comes to shopping
+Martha: if you want to buy durable stuff you usually pick brands you know, big brands
+Martha: and then it might not be fair trade product
+Jake: take leather for example
+Jake: if it's ecological it's cruelty free but it has higher carbon footprint than leather
+Martha: huh
+Jake: so your values clash all the time when you shop
+Martha: :(",Martha saw a documentary about minimalism.,"Julie is going to go to the gym for a week.  Julie has a lot of work to do, but she doesn't want to do it alone.   There's a lot to do in the gym, so she's going to take care of her hair and hair care. She's not sure if she'll be able to get it done in the morning, but it's not going to be a problem for a while, because she's",Low lexical alignment
+"Jamie: What do you think about doing those presentations in groups?
+Marlo: I’m so down man, I don’t wanna do it alone, it’s a lot of work
+Jamie: I know, interviews, then transcriptions, then compiling material, then writing
+Jimmy: Geeeeez, you guys are so right
+Jamie: I think we should talk to him to make like 3 presentations, so that gives us 3-4 people per team
+Alex: You guys are so not up to date:D
+Jamie: What you talking about?
+Alex: It’s already done, we have 2 groups, he send us subjects in email
+Jamie: LOL I was so convinced we gotta think of everything ourselves
+Alex: hahah nah 
+Jimmy: Did he divide us too?
+Alex: No we gotta do it ourselves
+Jimmy: Girls v Guys? 
+Jamie: hahahaha that’s gonna be fun, we kinda have parity right?
+Alex: Yeah I think so, I’m ok with that
+Marlo: But dudes, girls are so much better in this subject
+Alex: Thanks:D but I think you’ll manage
+Jamie: Ladies first, I give you right to choose first
+Alex: You give me rights:D that’s freakin new! THANK YOU
+Jamie: Just tryin to be a gentleman;)
+Jimmy: Yeah, you wish, you sexist pig:d
+Jamie: Hey, hey no name calling here! Ladies read it
+Jimmy: Oh you just diggin your own grave:D lol","Jamie, Marlo, Jimmy and Alex's teacher requires their class to divide into 2 groups, each making a presentation. The teacher sent them the presentation subjects via e-mail. Jamie, Marlo, Jimmy and Alex consider dividing the class into groups by gender. ","Julie is going to the gym today.  Julie has a lot of work to do.    I will try to make sure she is ready for the gym tomorrow, but she is not going to be there for a few days so she will have to take care of herself and her hairline. She will be back in a couple of weeks. Julia will be there in a few weeks to prepare herself for the exam tomorrow morning, so she can",Low lexical alignment
+"Dan: buy me a sandwich on your way to work.
+Kevin: ok, no problem!
+Dan: thanks!",Dan wants Kevin to buy him a sandwich on his way to work.,"Julie is going to the gym today.  Julie will be there for a few minutes.   Kate will come in a couple of minutes. Julia will come back in a few hours, so she will take a shower and then go to the bathroom to get some   iced tea. Julia has to go to her room. Julia is not sure if she needs to come in the morning, but she will come to the  office.",Low lexical alignment
+"Amber: Hi Erin, guess what, John and Annie are coming back to London!
+Erin: Hi Amber, wow that's news.
+Erin: What caused the change of plans?
+Amber: John lost his job in Germany! 
+Erin: What :O Seriously?
+Amber: Yeah, his whole team got liquidated.
+Erin: No way!?
+Amber: Yeah, and he was the only one who received an offer from the company to be relocated back to London.
+Erin: OK, well at least he's not unemployed.
+Amber: But he didn't accept it.
+Erin: Why not?!
+Amber: B/c they only offered him the job after a month & during that time he started searching for a new one.
+Amber: He got a better offer from a different IT company in London.
+Erin: Well good for him! 
+Erin: Since they weren't able to appreciate his work and they didn't offer him something right away.
+Amber: Exactly, but you know what this means for me?
+Erin: You're going to have to search for a new flat...
+Amber: Yup, we had an agreement that I would be renting their place until they returned from Germany.
+Amber: But you know, they planned to be there for at least 5 yrs.
+Erin: I can imagine that Annie isn't happy with this turn of events.
+Amber: She's pretty pissed off.
+Amber: I mean the plan was to save up for a house and only then come back to London.
+Amber: She had already enrolled in German classes & they were starting to feel at home there.
+Erin: That's too bad. Sometimes life turns out to be unpredictable.
+Erin: If you need somewhere to stay for a while, you can always stay at my place.
+Amber: Thanks Erin! Annie already told me not to worry, that I can stay with them until I don't find something new.
+Amber: But I've already started searching.
+Erin: Good luck and let me know if you need any help!
+Amber: Thanks, ttyl.
+Erin: Bye!","John and Annie are moving to London because he lost his job in Germany and found a better offer working in IT here. Annie isn't happy with the move. Amber, who was supposed to stay in their London flat for 5 years, has to move. Erin offers her place but Amber plans on staying with John and Annie.","Julie is going to the gym.  Julie has a lot of work to do, so she's going to take care of herself.   Kate is going out on a date with a friend, so they're going to go out on the beach together. Julie will go out with her friend, but she's not going to be there for a few days. Julie has to go on a trip to the beach with her boyfriend, so it's not",Low lexical alignment
+"Kim: What kind of gift would you like to get?
+Kim: Mom's asking.
+Harry: Haha. No need for a gift for me :D
+Harry: But you can tell your mom I just bought a new sofa and I need pillows.
+Harry: If she asks for the colour, tell her that grey is the best :D
+Kim: Sure! Thanks for info :) ","Kim is about to tell mom that Harry bought a new sofa, and he needs grey pillows.","Julie is going to go to the gym.  Julie has a lot to do.    Kate will take care of her homework. Julia will take her to the doctor. Julia wants to go with her friend. Julia is not sure what to do with her homework, but she will try to make sure it is ok. 
+Julie will go to a gym with her friends. Julie wants to do some stretching and exercise.",Low lexical alignment
+"Patrick: Any plans for tonight?
+Camille: Nothing. We could go out.
+Amanda: I'm going to a concert.
+Camille: Cool. 
+Amanda: In the city park. It's a free event. You can join us!
+Camille: What time are you guys going?
+Amanda: Around 9 p.m.
+Camille: I'll come.
+Patrick: Me too. Later we can go party. ",They will meet around 9 pm tonight to attend a free concert in the City Park.,"Julie's birthday is coming up on Saturday.  Julie is going to go to the cinema to watch a movie.   Kate will be there for a few hours. 
+Julie will come back on Saturday for a beer and a beer with her friends.  The movie will be at the cinema. Julie has to go out to the theatre to watch the movie with her friend, but she will not be there. Julia will go to",Low lexical alignment
+"Michael: hey, how are you
+Kai: hey! I am fine, just working too much. what about you? you travel so much!
+Michael: haha yes. At airport on my way back. looong trip
+Kai: where have you been now?
+Michael: argentina brazil and chile
+Kai: wow! how long?
+Michael: 2 weeks, lots of flights to make it work. I'm in Boston next weekend!
+Kai: really??! how come?
+Michael: just because I found a cheap ticket 😋
+Kai: nice:) but it's cold
+Michael: hmm well.. I can deal with the cold now
+Kai: are you not tired of all this travelling?
+Michael: hmm, a little bit but not really. I’m more scared to stay in London and do nothing, because I’m so bored of it
+Kai: I see, a man full of energy :)
+Michael: well sort of, for fun stuff, but tired of work. 
+Kai: yes, I remember quite well 😋
+Michael: Hahah. Thinking of resigning earlier than I was planning
+Kai: and then?
+Michael: I don’t have an answer to that one yet, and it’s not really a solution because I’d need to work 2 months notice period anyway, but I’ve just lost motivation after 3 years
+Kai: Would you like to leave London?
+Michael: yes asap
+Kai: for the Netherlands?
+Michael: maybe to recharge and look for jobs abroad, but I don't want to stay there. I know it’s not smart to quit without an alternative
+Kai: depends on the field. I don't know yours and your experience. But it can be a bit stressful also
+Michael: true, in my field it wouldn’t be good. Anyway I need to speak to my manager and discuss because I’m not happy in my job now. How’s everything on your side? too much work?
+Kai: yes, I basically never rest these days
+Michael: that’s not good, you need rest to avoid a burnout, which I had just before I went on holiday
+Kai: Probably, I have a conference 8th of Dec, then I'll rest a bit, I hope.","Michael is returning from trip to Argentina, Brazil and Chile. He will be in Boston next weekend. Michael doesn't like his job, he thinks of quitting it and leaving London. Kai's been very busy recently. She has a conference on 8th of December.","Julie is going to the gym for a week.  Julie has a lot of fun.    There's a lot to do, but it's not as fun as it used to be, so she's not going to do it for a month or two, so it's a bit of a pain in the arse to get back to her parents' place and get some exercise. 
+Julie will go to a gym on Friday.",Low lexical alignment
+"Russ: Hi Gurdun, are you feeling better?
+Gurdun: Hi Ross, a little bit better, yes, thank you.
+Russ: Do you think you'll be back at the uni this week?
+Gurdun: Not tomorrow for sure, but I hope Wednesday maybe.
+Russ: Oh, that's fine.
+Gurdun: Yeah. I'm feeling a bit weak still
+Russ: I guess that's pretty normal at this stage.
+Gurdun: I believe so. And the muscle pain.
+Russ: I know what you mean. I had flu like that three months ago.
+Gurdun: Luckily the headache's gone. It was absolutely awful.
+Russ: True enough. I had the same.
+Gurdun: Anyway, how are things with you?
+Russ: Same old, same old, you know. Not much happening in the middle of term.
+Gurdun: And the team?
+Russ: Oh yeah, we won the last match. It was a good game.
+Gurdun: Great. Listen Russ, I need to run. Catch up later.
+Russ: OK, talk to you later.",Gurdun has the flu. He is feeling better. Gurdun hopes he'll be back at the uni on Wednesday. Russ and his team won the last match. ,"Julie is going to the gym today.  Julie has a lot of work to do.    He's going to take her to a gym today, but he's not going to do it because he's sick and needs to go to the doctor tomorrow morning, so he'll have to go back to work tomorrow morning to check on his health. Julia will come back in a few hours, but she's not sure if he's feeling well.",Partial lexical alignment
+"Louis: <file_gif>
+Archie: Wtf? Lol!
+Louis: <file_gif>
+Archie: That one looks like Melanie
+Louis: True! Hahahahah
+Archie: Just like in this pic
+Archie: <file_photo>
+Louis: Lol! It's her!
+Archie: By the way, she was way hotter when she had cury hair
+Louis: I disagree, sir! She looks absolutely gorgeous with straight hair
+Archie: Oh well, you have the right to an opinion even if it's wrong XD","By looking at the photos, Archie thinks that Melanie looked nicer with curly hair. Louis disagrees.","Julie is going to go to the gym.  Julie has a lot of fun with it.    There's a lot to do, but she's not going to do it alone, so she's going to take care of herself and her hairline. Julia will try to make sure she doesn't look like she's in a bad shape. Julia wants to go out on a date with her boyfriend, but it's not a good idea.",Low lexical alignment
+"Gloria: This exam is a bit of a lottery in fact
+Gloria: You can't really get prepared, it's all about experience
+Emma: But there are some rules and some typical texts right?
+Gloria: You can see some texts from previous years
+Gloria: <file_other>
+Emma: Wow that's very useful
+Emma: I have never seen this site
+Gloria: Yes it's very good
+Gloria: Actually it's good to read all the texts because you will see that some phrases repeat very often
+Emma: How much time do you have for all 4 parts?
+Gloria: 4 hours
+Emma: Is it enough?
+Gloria: Well it has to be
+Gloria: Would be perfect to have 2 more hours... But on the other hand it would be really exhausting
+Emma: 4 hours and no breaks?
+Gloria: No breaks :/ So it's really important to be really focused and try to write as fast as you can
+Gloria: And read it carefully and correct during the last hour
+Emma: I'm going to read everything from that website, it's great",Gloria has an exam soon. It lasts 4 hours. Emma sent her a link to a website with some texts from previous years so that she can prepare for the exam better.,Julie is going to the gym today.  Julie has a lot of work to do.   I will try to get her some exercise and try to do some stretching and stretching in the morning and then go to bed at night to rest and get ready for the next day's training session. Julia will be back in a few hours and will take care of the rest of the day's work for the week and will go back to work on Monday.,Low lexical alignment
+"Colin: Hey I have some news that you would be really interested!(´･ω･`)
+Ava: What is it?
+Colin: How tall are you you said?
+Ava: 158...cm.. why?(-_-メ)
+Colin: Congratulations! You are defeated by penguin(☞ﾟヮﾟ)☞
+Ava: What are you talking about?
+Colin: Penguins' average  height is 162cm when they stand up （‐＾▽＾‐）オーホッホ
+Colin: So you are officially shorter than penguins☜(⌒▽⌒)☞",Colin informs Ava that with her height of 158 cm she is shorter than an average penguin.,"Julie is going to go to the gym.  Julie has a lot of fun with her friends.   Julie will try to get her hair done in a few minutes and then she will come back to her room to watch the video of the gym session with her friend, who is a bit older than she is, but she is not sure if she will be able to do it well enough to keep her hair in place for the rest of the",Partial lexical alignment
+"Grace: The hand sanitizer by the restrooms is empty. Do we have a refill/
+Mike: Yes, no problem. I'll get to it right away.
+Grace: Thx.",Mike will refill the hand sanitizer on Grace's request.,"Julie is going to go to the gym today.  Julie will be there for a few minutes.   Julie has a lot of work to do, so she will take care of her homework. Julia will come back in a couple of minutes, but she will have to come back to the bathroom and take a shower with her friends. Julia is not going to be late for the exam. Julia has to come in a few hours to get her",Low lexical alignment
+"Lorenna: Girls, Im sorry, I cant come to the party tomorrow :(
+Lorenna: Emma has a fever and I need to take her to the doctor.
+Ann: Oh Im so sorry about her:(
+Shirley: :( 
+Shirley: how's she feeling?
+Lorenna: not too bad, but I need to stay at home with her for a few days.
+Lorenna: she's sleeping now. 
+Ann: give her a kiss from auntie Anna! :*
+Shirley: and from me too! :*
+Lorenna: thanks! :*",Lorenna is not coming to the party because her daughter is ill. She is going to see a doctor with her. Ann and Shirley send kisses to the kid.,"Julie is going to the gym today.  Julie has a lot of work to do.    Kate will take care of her homework. Julia will take her to the doctor tomorrow morning to check on her condition and she will come back in a few hours to check up on her doctor tomorrow afternoon, so she will be there for a couple of hours before she goes to bed. Julia is not sure if she will have enough time to go to the",Partial lexical alignment
+"Hannah: Hey, do you have Betty's number?
+Amanda: Lemme check
+Hannah: <file_gif>
+Amanda: Sorry, can't find it.
+Amanda: Ask Larry
+Amanda: He called her last time we were at the park together
+Hannah: I don't know him well
+Hannah: <file_gif>
+Amanda: Don't be shy, he's very nice
+Hannah: If you say so..
+Hannah: I'd rather you texted him
+Amanda: Just text him 🙂
+Hannah: Urgh.. Alright
+Hannah: Bye
+Amanda: Bye bye",Hannah needs Betty's number but Amanda doesn't have it. She needs to contact Larry.,"Julie is going to the gym today.  Julie will be there for a few minutes.   Julie wants to talk to her about it, but she's not sure if she's going to be there. Julia will come back in a couple of minutes, so she'll come back with a new one tomorrow morning to check it out. Julia is not going to come back for a while. Julia has a lot of work to do today, so",Low lexical alignment
+"Leticia: would any of you have 10$ and could lend it? I'm really in need, I will gve it back as soon as possible
+Lora: sure
+Lora: is everything ok?
+Leticia: actually no...
+Leticia: I've lost my wallet, or someone stole it...i'm not sure but i always take care of my stuff so that's even more weird
+Miranda: shit...that's bad
+Miranda: if you need any help I'm also here
+Leticia: thank you girls, really
+Lora: you better call the bank and block your account
+Leticia: I've already done it
+Miranda: did you have like a lot of money in this wallet?
+Leticia: fortunately not...you know i hate dealing with cash
+Lora: at least that...
+Leticia: yeah...but i'm afraid i'll have to get new documents and i have no time for that :///////////
+Miranda: don't worry, maybe there will be some good person who posts it on lost/found
+Leticia: I hope so",Leticia lost her wallet with cards and documents and needs to borrow 10 dollars. Miranda and Lora offer help. The girls hope somebody will find the wallet and give it back.,"Julie is going to go to the gym.  Julie has a lot of work to do, so she's going to take care of herself.    Julia has to go on a date with a man who is a bit older than her, but she's not going to let him know if she wants to go. Julia will go to a gym with him, but he will not let her know if he wants to come. Julia is not sure if",Low lexical alignment
+"Charlee: I'm in class. Theatre in Portuguese lol
+Curtis: Realllly?
+Charlee: Yes. One of my subjects at the university that I attend is portuguese theatre. We are preparing a performance
+Curtis: What performance is this? Are you devising it?
+Charlee: A polish one translated into portuguese
+Curtis: Thats quite cool. Who is the writer?
+Charlee: Mrożek",Charlee is attending Portuguese theater as a subject at university. He and other students are preparing a play by Mrożek translated into Portuguese.,"Julie is going to the gym.  Julie has a lot of work to do, but she's not sure if she's going to do it well.   Kate is going out on a date with her boyfriend, but it's not going to be a good one, so she will have to go out with her friends. Julia will go out on her own, but they will meet at the gym next week. Julia is not sure what to do",Low lexical alignment
+"Angie: Hello. I'd like to make an appointment. 
+Ms. Quinn: Hello. Of course. What's your medical issue?
+Angie: It's kind of private...
+Ms. Quinn: I understand. No chats are recorded. And I need to know what you're coming in with to direct you to the correct doctor. 
+Angie: Well, fine. I have severe stomach pain.
+Ms. Quinn: When did it start?
+Angie: Like an hour ago. I took some pills but to no avail. 
+Ms. Quinn: I understand. Do you have your doctor?
+Angie: Yes. Doctor Cartman.
+Ms. Quinn: He's not in today. Doctor McCormick can see you in an hour. Will that be fine?
+Angie: Yes, thank you. I'm on my way.
+Ms. Quinn: I've signed you up and I'll tell the doctor you're coming. ",Angie's having an appointment with Doctor McCormick in an hour. She has strong abdominal pain.,"Julie is going to the gym today.  Julie will be there for a couple of hours.   There is a lot of work to do, so she will have to take care of herself and her dog, who needs to be taken care of by a vet. Julia will come back in a few hours, but she will be back in 2 hours for the exam tomorrow morning, so it will be a bit longer than she needs to do.",Low lexical alignment
+"Emma: Hi neighbour :)
+Emma: Do you want to take a stroll with the little ones?
+Abigail: Hey Emma :) I don't think that's a good idea.
+Abigail: My smog alert app is showing that the norms have been exceeded by 30% today :O
+Emma: Oh my, that sounds serious.
+Emma: I need to install that app.",Abigail is not going to take a stroll with the little ones. Her smog alert app is showing that the norms have been exceeded by 30% today.,"Julie is going to the gym today.  Julie will be there for a few hours.    Kate is going out with her friends. Julia will be at the gym for a couple of hours, but she's not going to go to the bathroom because she has a headache and needs to take a shower, so she will have to take care of her hairline for the next few days so she doesn't have to do it all the time.",Partial lexical alignment
+"Ana: You sleeping?
+Catherine: Not yet.
+Ana: Wanna go visit grandma tomorrow? I miss her.
+Catherine: Yeah that would be nice :) I'll call you when I wake up
+Ana: Oki :) sleep well, good night.
+Catherine:  Good night, u too.",Ana wants to visit grandma tomorrow. Catherine will go with her. She will call Anna when she wakes up.,"Julie is going to the gym today.  Julie will be there for a few hours.   Julie has a lot of work to do, so she's going to take care of her homework and will come back in a couple of hours to pick her up from work on Friday morning to pick up the kids. Julia will come in a few minutes, so Julia will take her to the bathroom and take a shower to get ready for her.",Low lexical alignment
+"Maddie: I'm in Asda, do you need anything?
+John: could do with a white bread and some apples 
+Maddie: ok. Gala?
+John: yes please ta",Maddie will buy a white bread and apples on John's request.,"Julie is going to go to the gym.    Julie has a lot of work to do, so she's going to take a break from work and go to a gym with her friends.  There's a lot to do and she's not going to be able to do it for a few days. Julia will come back in a few hours, but she'll come back on Friday for a beer and some  iced gingerbread.",Partial lexical alignment
+"Laura: Hey I have bad news 
+Kristian: Is your mom ok? 
+Laura: She passed away this morning
+Laura: 😭
+Kristian: Oh noo
+Kristian: My condolences so sorry!
+Anne: I am so sorry to hear that 
+Laura: She fought hard
+Laura: It was a hard battle
+Kristian: You want us to come see you? 
+Anne: We want to spend more time with u now
+Laura: Sure
+Anne: Stay strong girl ",Laura's mom passed away this morning. Anne and Kristian are showing their support to Laura.,"Julie is going to the gym today.  Julie has a lot of work to do, so she's going to take care of herself.   Kate will be there for a few hours, but it's not going to be a good time for her to go to the bathroom, so Julia will come back in a couple of hours to check on her and check on the gym's schedule tomorrow morning, but she's not sure if she's ready.",Low lexical alignment
+"Lydia: <file_photo>
+Camila: Say whaaaaat?
+Lydia: Would you believe it?
+Camila: But how?
+Lydia: I added him on Facebook. He accepted my invitation. I viewed his profile aaaand... ""engaged""!
+Camila: What a bastard... But I don't get it... He knew you would see it.
+Lydia: I don't know... Maybe it's a sort of open relationship?
+Camila: Does he still write to you?
+Lydia: Yes, but I'm trying to ignore him.
+Camila: Gosh... If this girl knew...
+Lydia: Yeah... I'm embarrassed now.
+Camila: You shoulnd't, you didn't know. It's not your fault. And nothing happened. You two just texted.
+Lydia: But how... It was so dirty.
+Camila: C'mon, how would you know. I can't believe he is still texting you, now... When you know everything...
+Lydia: That's weird, I know. Do you think I should talk to him?
+Camila: I wouldn't pull any punches.
+Lydia: But we work in the same company. I don't want it to be awkward.
+Camila: You're kidding? You should talk to him. It's not fair what he's doing and it cannot be like that anymore! Think about this girl!
+Lydia: Yeah, you're right. This scumbug will regret that he met me.",Lydia has exchanged sexual messages with him. Lydia does not feel like pursuing the affair because he is engaged. Lydia will have a word with him because what he is doing is unfair.,"Julie is going to the gym today.  Julie has a lot of work to do.   Martha is going out with her boyfriend, but she doesn't want to go out with him because she's afraid of him, so she's going to go to a gym with him instead of going out alone with him, because she can't do it alone with her ex-boyfriend, because he's not going to be there for a week.",Partial lexical alignment
+"Kathy: <file_picture>
+Kathy: Aunt on the chair getting her haircut today :)
+Kathy: I think I'm also going to get something done today
+Kathy: Maybe get it cut a bit shorter
+Olivia: ooo how fun! I am just chillin today 
+Olivia: <file_picture>
+Kathy: <file_picture>
+Kathy: : <file_picture>
+Kathy: The end results :) 
+Olivia: Very cute! 
+Olivia: <file_gif>
+Olivia: Although not a big difference with Aunt's hair. But yours looks really nice!
+Kathy: Thanks!",Kathy had her hair cut.,"Julie is going to go to the gym.  Julie has a lot of work to do, but she's not sure if she's going to do it well or not.   Jane will try to get her hair cut in a few weeks. She's not going to be there for a week, but it looks like she'll be back in a couple of weeks, so she'll try to keep it nice and cut it in the morning.",Partial lexical alignment
+"Amelia: Just wanted to say again, thank you so much for coming to Elliot's birthday party. He loved it! 
+Lindsay: No worries, Finlay had a lovely time! thanks for having us!
+Amelia: it wouldn't be the same without you guys xx
+Lindsay: glad he had a good time! x",Amelia thanks Lindsay for coming to Elliot's birthday.,"Julie's birthday is coming up on Saturday.  Julie is going to go to the cinema to watch the movie.   Kate will be there to watch it. 
+Julie will come back on Sunday to watch a movie with her friends. Â   Julie likes the movie, but she doesn't want to go there because she has a lot of work to do this weekend so she will have to go home on Sunday.",Low lexical alignment
+"Kim: Hey Ben, I see you are online today.
+Ben: Hey
+Kim: You are offly quite this days did you know that?
+Ben: Nothing just having a downtime.
+Kim: What’s that got on your post?
+Ben: I think an internet place is look for programmers, Am I reading this right??
+Kim: Let me see,.. You are right.
+Ben: Umhh..
+Kim: What are doing tonight Ben, pizza with coke ? Like we did it last time?
+Ben: Oh no no we have got do that again for sure, do you mind if I get a rain check?
+Kim: Sure, So, will I see you tonight.
+Ben: I will give you a call.
+Kim: I'll be waiting..","Ben is having a downtime, isn't very talkative. Kim wants to see Ben tonight but he has to rain check.","Julie is going to the gym today.  Julie has a lot of work to do today, so she's going to take a break from work.   Kate will be there for a couple of hours to take care of the kids, but she's not going to go out with her parents. Julia will come back in a few minutes, so Julia will take a shower and talk to her parents about it. Julia wants to talk to Kate.",Partial lexical alignment
+"Carla: Hey
+Carla: how are you today?
+Raul: not too well
+Carla: what's wrong? did you sleep?
+Raul: it was a really crappy night
+Raul: and yesterday evening
+Raul: and today morning
+Raul: i started off with a fag
+Raul: i don't even know what triggered me off 
+Raul: yesterday Jen had to go to a friend
+Raul: she'd broken up with her bf and Jen went to sit with her
+Raul: and she stayed for the night
+Raul: so i thought it's be a good evening just for myself
+Raul: but i was just so pissed off all the time
+Raul: and then i had those weird dreams of my uncle
+Carla: shit ;/ sounds awful
+Raul: yeah it was :/
+Carla: ;*",Raul's had a bad night and day. ,"Julie is going to the gym today.  Julie has a lot of work to do.    Martha has to go to work today. She's going to take care of her hairline. Julie will come back to work on Monday morning and then go to the doctor tomorrow morning to check on the hairline and make sure it's healthy. 
+Julie wants to go out with her friends. Julie is not going to be late.",Low lexical alignment
+"Elena: Happy birthday my dear!
+Dorothea: Oh thank you darling! <3
+Elena: I wish you all the best and I hope all your dreams come trueee!
+Dorothea: Haha thanks!
+Elena: Are you going to celebrate today?
+Dorothea: Yes, I'm gonna meet Tom and we're going to eat something in the town :)
+Elena: Cool! So enjoy guys! And see you on your party on Saturday! :D
+Dorothea: Thx! Love U :* and see you soon! ",Dorothea is having a birthday dinner in the town with Tom. Elena is seeing Dorothea at her party on Saturday. ,"Julie's birthday is coming up on Saturday.  Julie is going to go to the cinema to watch the movie.   Kate will be there for a few hours. Julia will be at the cinema with her friends. 
+Julie will go to see the movie with her boyfriend. Julie likes the movie, but she will have to wait for her parents. Julie will come back on Saturday to watch it with her parents for a bit.",Partial lexical alignment
+"Andy: Hello. I have had a good look and have done some tests on the mould in your spare bedroom upstairs and in the dinign room.
+Betty: Hello Andy. Thank you for that, what are your thoughts? 
+Andy: I think it is caused by condensation, as most of the moist settles on and around the windows.
+Betty: Why is that?
+Andy: Those are the coldest areas and therefore where the moist in the warm air turns into water. On the windows its just water, on the walls the moist will allow mould to grow.
+Betty: So why is it all over the spare room walls, and all around the dining room? but not in other rooms?
+Andy: Probably because they have external walls which are cooler than internal walls.
+Betty: so why only that bedroom and not the other ones?
+Andy: I guess those rooms are most effected as the spare room is next to the bathroom and the dining room next to the kitchen.
+Betty: But why isnt there mould on the kitchen and bathroom itself then?
+Andy: I think that is because the kitchen doesn't have external walls and the bathroom has only one external wall and a fan in it. The difference when i measured it between internal wall and external wall is about 4 degrees.  
+Betty: Does that mean we need new double glazed windows or new wall insulation?
+Andy: Not necessarily. that would make a little difference but would still leave you with moist air in the house, so it would just settle somewhere else.  
+Betty: So what would you recommend?
+Andy: I would install a fan system, or PIV system, which would circulate air to dilute and take some moisture out of the air. It would be installed in your loft and be on continuously during day and night. 
+Betty: That sounds good. would that be sufficient? 
+Andy: If you buy a decent size it will be, but you would also need to treat your walls to get rid of the current mould. That will not go away by itself.
+Betty: OK, is this something your company can help with?
+Andy: It is indeed, we can repaint as well if you want. 
+Betty: Good point. Could you please send me a detailed quote for the work via email?
+Andy: Of course, I will have that done by Friday. 
+Betty: That would be great. And again, thanks for today!
+Andy: No problem, speak soon.",Betty's house has mould due to condensation. Andy will send her a quote for the work needed by Friday.,"Julie is going to go to the gym.  Julie has a lot of work to do, so she's going to take care of her hair.   There's a lot to do in the gym, but she doesn't have time to do it all. Julie will go to a gym with her friends and she will try to get her hair done in a few days. Julie has to work out a lot, but it's not going to be",Partial lexical alignment
+"Fiona: Are you free?
+Tina: Yes, what's up?
+Fiona: I'm trying to prepare a nice dinner for Chris and I thought that maybe I could prepare this tart of yours :)
+Tina: I'm flattered!
+Fiona: Well, it IS delicious :) Could help me do it?
+Tina: Sure! It's not difficult. Do you have anything ready?
+Fiona: I must admit I bought the crust...
+Tina: Oh, ok :P Pity, but well, it's too late now.
+Fiona: I tried making the filling once, but I finished with lemony scrambled eggs...
+Tina: It happens, don't worry. The thing is that once you start adding eggs you can't stop mixing it, otherwise you'll end up with scrambled eggs.",Fiona wants to prepare dinner for Chris. She is thinking of Tina's tart. She will help her make it.,"Julie is going to go to the gym.  Julie has a lot of work to do, so she's going to take care of herself.   Kate will come over for a few minutes to help her with the exercise, but she's not going to be there for a couple of hours so she'll have to go out with her friends. Julia will come back in a few hours. Julia has to go back to her room to get some exercise",Partial lexical alignment
+"Ben: Where are you?
+Emma: at the rare of the bus
+Ben: why?
+Emma: there are some free seats here
+Emma: so I can have a nap even
+Ben: good idea
+Emma: when are we going to arrive to NY?
+Ben: around 4.30 PM
+Emma: if traffic is not crazy
+Ben: right, we will see
+Emma: could you come here and wake me up around 4.15?
+Ben: sure
+Emma: thanks!
+Ben: sleep well
+Emma: I'll try",Emma is about to take a nap in the back of the bus to New York. Ben and Emma will be there around 4.30 pm. Ben will wake Emma up 15 minutes prior to their arrival.,"Julie is going to the gym today.  Julie will be there for a couple of hours.   Kate will be at the gym for a few minutes and then go to the bathroom to get some exercise. 
+Julie has a lot of work to do, so she will come back in a few hours to take care of the kids, but she will be back in 2 hours to get her hair done and prepare her hair for the exam.",Partial lexical alignment
+"Jesse: can i borrow your razor?
+Stig: what happened to yours?
+Jesse: i broke it. fell right out of my hands",Jesse broke his razor and wants to borrow Stig's.,"Julie is going to the gym today.  Julie has a lot of work to do.    He's going to take her to the bathroom and she needs to go to the doctor. Julie will come in a few minutes to check on her condition. She will come back in a couple of minutes. Julie has a headache, but she's not going to come in until she's done with it, so she can't go there for a while",Low lexical alignment
+"Sam: Where are you?
+Kate: downstairs
+Sam: already?
+Kate: sure, come down
+Jeff: We're in the little room next to the reception
+Kate: have you noticed the woman making a cake?
+Sam: yes
+Kate: did you see the cake?
+Sam: I didn't pay attention, why?
+Kate: there was a huge penis on it
+Kate: made of marzipan or sth
+Sam: hahah, really?
+Kate: when I noticed it, I started laughing
+Kate: so she laughed too
+Sam: nice
+Kate: I asked her what's she doing
+Kate: Somebody ordered a cake with a huge penis with balls and chocolate hair
+Sam: hahah, I must see it!
+Kate: she is working in the small room under the stairs
+Sam: right, there is a kitchen",Kate and Jeff are downstairs in a room next to the reception. Some lady is making a marzipan cake. ,"Julie is going to go to the gym.  Julie has a lot to do.    There are a lot of things she needs to do, but she's not sure if she's going to be able to do it on her own or with her friends. Julia will come back on Friday for a few days to check out the gym, but it's not a good idea to go there for the weekend so she can't go there alone.",Low lexical alignment
+"Alex: Hon, could you buy some milk?
+Martin: You kiddin me, I just bought two yesterday
+Alex: Well, I have nothing for my defense, I'm just craving milk lately:D
+Martin: You're lucky that I love you, two milks coming up in couple of hours, I gotta finish the project
+Alex: You are my hero!",Martin will get Alex two bottles of milk after he finishes the project.,"Julie is going to go to the gym.  Julie has a lot of work to do.   Julie will take care of her hair and hair care. Julia will take her to the bathroom and wash her hair.  Julia will come back in a few minutes and will try to get it done. Julia is not sure what to do with her hair, but she will take it out of her purse. Julia has to take it off.",Partial lexical alignment
+"Callan: Something's wrong with my Samsung S8.
+Wade: What, exactly?
+Callan: All I get is a black screen.
+Wade: Did you drop it or something?
+Callan: I think I know, this has happened before.
+Wade:  It did? What happened before?
+Callan: It overheats and then it takes a while for it to restart again..
+Wade: That sucks.. Be carefull with the battery, it can be dangerous.
+Callan: It sure can, but I'm going to the store and let them see it. It's still under warranty.
+Wade: Will you lose all your stuff?
+Callan: No, I always back up my files.","Callan's Samsung S8 overheats, so he's going to the store to get it repaired.","Julie is going to the gym today.  Julie has a lot of work to do, so she's going to take care of her hair.   Julie will come back in a few minutes.  The gym will be open for a couple of hours, but it's not going to be a good time. Julia will come in the morning, but she's not sure what to do with her hair, so Julia will call the doctor.",Partial lexical alignment
+"Olafur: are we doing anything for New Year's Eve?
+Nathalie: I was thinking about something classy, like opera or sth like that
+Zoe: how much does it cost?
+Olafur: opera is not for me
+Nathalie: so what do you propose?
+Nathalie: it's 100$ 
+Olafur: I was thinking about partying somewhere
+Nathalie: partying sounds fun, as long as it will be classy
+Zoe: <file_link>
+Zoe: Breakfast at Tiffany's party sounds classy
+Olafur: <file_link> 
+Olafur: is it classy enough?
+Nathalie: :O
+Nathalie: this club is AMAZING
+Zoe: whoa
+Nathalie: we'll going to Soho then
+Olafur: we just need to hurry up and buy some tickets soon
+Zoe: sure","Nathalie, Olafur and Zoe are planning the New Year's Eve. Nathalie wants something classy. Olafur doesn't like opera. They want to go to the Breakfast at Tiffany's party in Soho.","Julie is going to the beach with her boyfriend.  Julie will be there for a few days.    Martha will go out with her friends and watch a movie with her friend, but she's not going to go out for a date with him because she doesn't want to go to a party with him, so she's going to stay at home and watch some movies with him. 
+Julie has a lot of friends.",Low lexical alignment
+"Kirsten: Youth group this Friday, don't be late.
+Alex: What time?
+Kirsten: 7 pm. We're going bowling, so we'll meet up and then all go together.
+Alex: Cool. See you.
+Kirsten: Bye",Kirsten reminds Alex that the youth group meets this Friday at 7 pm and go bowling.,"Julie is going to the gym today.  Julie will be there for a few hours.   Kate will be at the gym for a couple of hours and then go to the cinema to watch a movie with her friends. 
+Julie's parents are going to meet at 6:30 pm at the cinema and will meet at the corner of the corner to watch the movie with the kids. Jane will come to see the movie at 7:",Partial lexical alignment
+"Rob: I wanna start Get off the couch challenge! Who's with me? I'm gonna start with 30 min of activity every day.
+Greg: way ahead of you mate! at least 60 min a day!
+Rob: good for you! 30 min a day is gonna be challenging for me!
+Greg: good luck then!
+Will: don't be too hard on yourself. better to be realistic. fingers crossed!
+Anna: i'm in! 30 min sounds reasonable! 
+Greg: look for variety of exercises such as walking, biking, swimming whatever you enjoy!
+Anna: i'm gonna need lots of support from you guys!",Rob wants to start doing 30 minutes of physical activity every day. Greg is already doing 60 minutes. Anna wants to start exercising just like Rob. ,"Julie is going to the gym today.  Julie will be there for a couple of weeks.    I will try to get her some exercise, but it's not going to be as good as it used to be. She's going to go to a gym with her friends and she's not sure if she will be able to do it for a week or two, so she will have to go back to her parents' place to get some",Low lexical alignment
+"Harry: and? have you listened to it?
+Jacob: listened to what?
+Harry: to the song i sent you 3 days ago -.-
+Jacob: oh shit, i completely forgot...
+Harry: ofc again
+Jacob: don't be like this :* i'll do that later tonight
+Harry: heh, okay
+Harry: i'm really curious what you'll think about it
+Jacob: i'll let you know, a bit busy right now, speak to you later!
+Harry: okay",Jacob hasn't listened to the song Harry sent him 3 days ago. Jacob will do it later tonight and let Harry know what he thinks.,"Julie is going to the gym today.  Julie has a lot of work to do.   Julie will be there for a couple of hours. Julie will come back in 2 hours to take care of the kids, but she will be late for the gym. Julie is not going to go to the doctor because she has a headache. Julie has to go home for a few days. Julie and Julia are going to meet up at 6:30",Low lexical alignment
+"Adam: I have a juicy gossip for you guys ;)
+Borys: About whom?
+Adam: So apparently, Iga planned a weekend getaway with her boyfriend, but they had to cancel because he couldn't talk his group into changing the date of the presentation :D
+Katia: And she is pissed?
+Adam: What do you think? That is why they aren't sitting together since Monday ;)
+Katia: Who would have expected such a gossip girl from you :D","Iga and her boyfriend are not sitting together since Monday, because they had to cancel their weekend getaway. It made Iga very angry. Iga's boyfriend failed to convince a group to change the date of the presentation.","Julie is going to the gym today.  Julie has a lot of work to do.    Martha is going out with her boyfriend, so she's going to go out with him for a few hours. She's going on a date with a guy who's a lot older than she is. She'll meet up with him in a few minutes and they'll talk about it later. Julie will come back in a couple of hours.",Low lexical alignment
+"Ann: What should I prepare 4 my dad's birthday?
+Fiona: How old is he?
+Ann: turning 50
+Fiona: wow, a round birthay, it must be sth big
+Ann: I know, but I don't have any idea
+Fiona: surprise party?
+Ann: My dad hates dose
+Fiona: ok, so what does he like?
+Ann: I don't know, he watch a lot of military movie
+Fiona: well, a movie ticket is probably not what you thought of
+Ann: not even close
+Fiona: Maybe some event. U know like bungee jumping or parachute jump
+Ann: that would be nice but he's afraid of heights
+Fiona: damn, maybe sth you can do together
+Ann: well I was plannig dinner with the whole family, but that's not enough
+Fiona: yes, there should be sth special also
+Ann:  I know, but I'm out of 
+Fiona: Let me think. Nothing with heights but maybe sth on the ground? Racing? Horse riding?
+Ann: ok, it's a good direction. Maybe some team play, we could go with the whole family
+Fiona: u said he likes military... maybe paintball? 
+Ann: I don't know how my mum will react but I like it :D
+Fiona: I guess she's not into military
+Ann: not really, no. But it's dad's birthday so she has to accept it. Thx for the help
+Fiona: no problem",Ann doesn't know what she should give to her dad as a birthday gift. He's turning 50. Fiona tries to help her and suggests a paintball match.,"Julie is going to go to the gym.  Julie has a lot of fun with her friends.    There are some great things to do in the gym, but she's not going to be there for a few days. Julia will go to a gym with her friend, but it's not a good idea to go there alone, because she's going to have to go out of town for a couple of weeks to get some exercise.",Low lexical alignment
+"Greg: Hi there, I'm coming for a business trip soon and would stay for two nights longer in BG
+Greg: Could I stay at your place?
+Nina: Sure
+Nina: How could you possibly ask that at all
+Nina: Happy to see you soon
+Greg: :-D
+Greg: Super cool, see you soon! Kiss
+Greg: I'm happy too
+Nina: How do you come? Shall we pick you up from somewhere?
+Greg: No Dear. I'll be going directly to work, they are picking me up; two days at work and then back to a city 
+Greg: Don't prepare anything, please!
+Nina: Ok, we are in touch 
+Greg: <3",Greg asks Nina to accomodate him for two days while he's on a business trip.,"Julie will be back in town for a week.  Julie is going to the gym and will take a shower.   Kate will be there for a couple of hours and will pick her up from the airport. Julia will pick him up at 6:30 pm. Julia is not sure if she will be able to go to the airport, but she will come back in a few minutes. 
+Julie has a lot of work to do.",Low lexical alignment

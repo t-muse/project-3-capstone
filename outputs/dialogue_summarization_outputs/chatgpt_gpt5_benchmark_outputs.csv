@@ -1,0 +1,112 @@
+dialogue,summary,bert_gpt_generated_summary,review_label,chatgpt_gpt5_summary
+"Jeff: Do you know guys anything about the agreement?
+Vladimir: the most important is that they decided it's neither a sea nor a lake
+Vladimir: so it will have a special legal status
+Tanya: and they will completely divide the seabed up
+Jeff: sure, it's rich in resources
+Donald: yeah, mostly gas and oil
+Vladimir: and ""between 80-90% of the world's caviar is sourced from the Caspian""!!!
+Jeff: hahaha, right!","In the agreement it was decided that it's neither a sea nor a lake and it will have a special legal status. They will also completely divide the seabed up. It's rich in resources, mostly gas and oil.","Julie is going to the gym.  Julie has a lot of work to do, but she's not going to do it alone.   There's a lot to do in the gym, so she's going to take care of herself and her hairline. She's not sure if she'll be able to get it done in time, but it's not as bad as it used to be, so it's a good idea to try.",Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Erin: hey what's up. what you're doing today? Would you find some time to do the interview? :)
+Ashley: Hi! I’m free whenever
+Erin: Great, are you at the camp?
+Ashley: Yep, I’m here now.
+Erin: Ok I can come over there
+Ashley: Sounds good. Just shoot me a message and we can meet at the pool or restaurant
+Erin: Alright!
+Erin: Is the wifi good today?
+Ashley: Yeah pretty decent, but usually it's less spotty in the restaurant area
+Erin: Ok I see, so the restaurant it is
+Ashley: Alright
+Erin: I'm on my way!
+Ashley: I'm sitting in the back",Erin will meet Ashley in the restaurant for the interview. ,"Julie is going to the gym today.  Julie has a lot of work to do.    Kate will be there for a couple of hours. Julia will come back on Friday morning to take care of the kids, but she will be back on Saturday for a few more hours to do some homework and then go to the library to check on her computer. Julia is not sure if she will go to work on Saturday, so she will have to",Partial lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Kane: have you heard the new 30 seconds to mars album?
+Shannon: no, is it good?
+Kane: you should so check it out
+Shannon: ok thanks for the recommendation
+Kane: no prob",Kane recommends the new 30 Seconds to Mars album to Shannon.,"Julie is going to the gym today.  Julie has a lot of work to do.    Kate will be there for a few minutes and then she will come back to her room to talk about it. 
+Julie will come in a couple of minutes to talk to Kate about it, but she will have to go to the bathroom to get her hair done and make sure she's not going to be late for the exam tomorrow.",Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Joana: wana play some games?
+Sandy: what games?
+Joana: maybe dixit?
+Joana: or carcassonne?
+Sandy: why not?
+Joana: ok, I'll bring them 2 u
+Sandy: great :)",Joana will bring Sandy some games like dixit and carcassonne.,"Julie is going to the gym.  Julie has a lot of work to do, so she's going to take a break from work.   Kate will take care of her homework. Julia will come back in a few hours, so Julia will take a shower and then go to the bathroom. Julia has to go to her room to get some   ersatz  erythems and  a bottle of iced tea.",Partial lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Thelma: i dont have anything to wear
+Louisa: your wardrobe is full of clothes
+Thelma: but i have to look wonderful
+Louisa: ok i can bring you my red velvet dress
+Thelma: really? :O
+Thelma: it would be great!
+Louisa: no problem ;)",Louisa will lend Thelma her red velvet dress.,"Julie is going to buy a new dress for her birthday.  Julie will buy it for her.    Marissa will buy her a dress for the party, but she will have to go to the mall and buy it herself  before the party. 
+Julie wants to wear it on her birthday, so she will go to a party with her friends. 't sure if she likes it, but it's not going to be",Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Dan: <file_photo>
+Hulk: omg! Did it hurt?
+Dan: no. I got an injection with anaesthesis. But its not working any more and it hurts:(
+Pete: you're quite swollen
+Dan: Its nothing compared to yesterday!
+Hulk: you're kidding
+Hulk: were you even more swollen than this?
+Dan: Yes
+Pete: Jesus",Dan's had an injection with anaesthesis because he got swollen. He feels it's not working though and it still hurts him.,"Julie is going to go to the gym.  Julie has a lot of painkillers, so she's going to have to take some of them.   There's no way around it, but she's not going to be able to do it for a few days. Julie will try to get some of the painkillers she needs, but it's not good enough to keep her going for a week or two, so Julie will have to go.",Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Dick: We're going to the apt now, wanna come and see it too?
+Frank: Yeah, plus I can talk you into buying it, so we could be neighbours :)
+Dick: You know which one it is right? It's 32/3
+Frank: Ok, thanks. I know all the apts in building 32 are for sale, but I didn't know which one you wanted to buy.
+Dick: It's the big on with the terrace, around 85 m
+Frank: Grrr.... I'm jealous cause mine's only 65.
+Dick: :)
+Frank: If you decide to buy it, I have a contractor that does everything, and he's dirt cheap too!
+Dick: Cool, I'll be putting most of my cash in as a down payment, so I won't have much left for renovations.
+Frank: How much do you have, 10% or 15%.
+Dick: We're putting down 10. We can get quite a good mortgage rate apparently.
+Frank: Alright, sounds good. How many apts have you seen already?
+Dick: This will be the first one in this neighbourhood.
+Frank: But in total?
+Dick: 5. We saw 2 last week and 3 last month, but nothing really appealing,
+Frank: You're gonna love my area. It's so peaceful and tranquil.
+Dick: I'm gonna have to liven up the place then :)
+Frank: Ok, whatever. Don't forget to bring a measure. Do you have one of those electronic ones?
+Dick: No
+Frank: I'll bring one then. They're super cool and easy to use. You can plan each room by knowing the dimensions.
+Dick: Ok, great. See you in 30 min.
+Frank: Ok",Dick is going to buy an apartment in Frank's neighbourhood. Dick and Frank are going to see the apartment in 30 minutes.,"Julie is going to the gym for a week.  Julie has a lot of work to do, so she's going to take care of herself.   Kate is going out on a date with a friend, but she doesn't want to go out with him because she's afraid of his attitude and he's not going to let her know if she wants to go. Julia will go to a gym with her friend, so they can't go out",Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"David: Hi victor how are you?
+Victor: i am fine thanks, what about you?
+David: very well thanks, i heard you have taken over Chris's company? is that true?
+Victor: Yes he was under huge debt, but he is still working as Director
+David: That is good, your running company at its old premises?
+Victor: No i sold off the office and accommodated them in my office, you know there is a lot of free space.
+David: yes i know. thats good to hear i was worried about Chris but really appreciate what you are doing.
+Victor: he was not willing to get help so i thought to do it this way.. and he can own it back anytime he wants
+David: God bless you
+Victor: Thanks, hows your business?
+David: its good but not too much work these days..
+Victor: yes market is very slow..
+David: yes expecting it to get better by the end of the year.
+Victor: really? we can hope for the best
+David: yes.","Victor took over Chris's company, which was under a huge debt. He sold the office and did some changes but Chris still works there as Director. David's business goes very slow but he expects it to get better by the end of the year.","Julie is going to go to the gym.  Julie has a lot of work to do, but she's not sure if she's going to do it well or not.   There are a few things she needs to do to prepare herself for the gym, but it's not as bad as it used to be. She's not going to be there for a few weeks. She will go to a gym with her parents. 
+Julie",Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Chandler: Phoebe!! Do you have money?? 
+Phoebe: Yes I have .. But why do you need it..
+Chandler: Open your door.. And pay the delivery guy standing outside my door..
+Phoebe: Oh chandler !! you idiot... On my way..",Chandler asks Phoebe to open the door and pay the delivery guy standing outside his door.,Julie is going to go to the gym.  Julie will be there for a few minutes and will come back with a bottle of water.   Julie wants to take a shower and then go to her room. Julie will take her to the bathroom to get some iced tea. Julie has to take her iced  iced water and iced coffee   in case she needs to go back to the  ianro.,Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.
+"Martha: how do you feel about minimalism?
+Jake: I used to think it's total bullshit
+Jake: like, it's still about spending
+Jake: but it's about shifting the paradigm from buying cheap to buying expensive stuff
+Martha: if expensive lives longer, ofc
+Jake: right
+Martha: I'm asking because I just saw this documentary about minimalism gurus
+Martha: and I felt mixed about it
+Jake: I think it's a good idea to buy things that will serve you longer
+Jake: but it's so difficult to be mindful about everything you buy
+Martha: I feel there are so many conflicting priorities when it comes to shopping
+Martha: if you want to buy durable stuff you usually pick brands you know, big brands
+Martha: and then it might not be fair trade product
+Jake: take leather for example
+Jake: if it's ecological it's cruelty free but it has higher carbon footprint than leather
+Martha: huh
+Jake: so your values clash all the time when you shop
+Martha: :(",Martha saw a documentary about minimalism.,"Julie is going to go to the gym for a week.  Julie has a lot of work to do, but she doesn't want to do it alone.   There's a lot to do in the gym, so she's going to take care of her hair and hair care. She's not sure if she'll be able to get it done in the morning, but it's not going to be a problem for a while, because she's",Low lexical alignment,API key not available. Set OPENAI_API_KEY to run the ChatGPT / GPT-5 benchmark.

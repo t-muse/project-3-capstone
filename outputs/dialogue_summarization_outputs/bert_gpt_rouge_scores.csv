@@ -1,0 +1,5 @@
+model,metric,score
+BERT Encoder + GPT-2 Decoder,rouge1,0.13069101913224407
+BERT Encoder + GPT-2 Decoder,rouge2,0.018973570908097682
+BERT Encoder + GPT-2 Decoder,rougeL,0.09523185184250316
+BERT Encoder + GPT-2 Decoder,rougeLsum,0.09706826642083412
